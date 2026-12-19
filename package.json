@@ -1,0 +1,15 @@
+{
+  "name": "ip-address-converter",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Convert IPv4 and IPv6 addresses to integer (decimal), hex, binary, octal, IPv4-mapped IPv6 and reverse DNS (in-addr.arpa / ip6.arpa); see whether the address is private, CGNAT or public.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://network.eretek.com/en/tools/ip-address-converter",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
